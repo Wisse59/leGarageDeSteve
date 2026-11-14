@@ -32,6 +32,21 @@ function Actus({ choixLangue, setChoixLangue, languesDispo }) {
       <Navigation choixLangue={choixLangue} setChoixLangue={setChoixLangue} languesDispo={languesDispo} />      
       <div id="postsFacebook">
         <p>{languesDispo[choixLangue][128].text}</p>
+        {dataActus.length === 0 ? (
+          <p>Chargement des actus...</p>
+        ) : (
+          dataActus.map((post) => (
+            <div className="postFacebook" key={post.id} style={{ marginBottom: '20px' }}>
+              <div 
+                className="fb-post" 
+                data-href={post.permalink_url}
+                data-width= "auto"
+                data-show-text="true"
+              ></div>
+            </div>
+          ))
+        )}
+        {/*code de depannage au cas de pblm avec mon compte meta
         <div className="postFacebook">
           <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid02An7b7AzL9qrThWrfgLF7K6p9aXERte5qRehr335KhZD27VvXSxdVfSyWJHAhxpuDl%26id%3D61595868208890&show_text=true" width="100%" height="100%"
           style={{'border':'none', 'overflow':'hidden'}}
@@ -46,23 +61,7 @@ function Actus({ choixLangue, setChoixLangue, languesDispo }) {
           <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0AKo5tKMi1He5TdMP1pUmqTEESb7njiTumVz9PoDbVh3jrMG3iLSkJVDmSxXeQ1MHl%26id%3D61595868208890&show_text=true" width="100%" height="100%"
           style= {{ 'border':'none', 'overflow':'hidden'}}
           scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
-        </div>
-        {/* mis en pause le temps de recuperer mon compte meta
-        dataActus.length === 0 ? (
-          <p>Chargement des actus...</p>
-        ) : (
-          dataActus.map((post) => (
-            <div className="postFacebook" key={post.id} style={{ marginBottom: '20px' }}>
-              <div 
-                className="fb-post" 
-                data-href={post.permalink_url}
-                data-width= {(window.innerWidth<628)? "400" : "500"}
-                data-show-text="true"
-              ></div>
-            </div>
-          ))
-        )}
-        */}
+        </div>*/}
       </div> 
       <Footer choixLangue={choixLangue} setChoixLangue={setChoixLangue} languesDispo={languesDispo} />
     </div>

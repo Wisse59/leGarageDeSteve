@@ -217,11 +217,11 @@ const Accueil = ({ choixLangue, setChoixLangue, languesDispo }) => {
                               <p>{languesDispo[choixLangue][27].text}</p>
                           </div>
                           <div className="contenuBulle">
-                            <p onClick={() => ((trioActif === 2) && !empecherClicTrio) && envoiRDV("Remise d'aplomb", "Remise d'huile")}>{languesDispo[choixLangue][28].text}</p>
-                            <p onClick={() => ((trioActif === 2) && !empecherClicTrio) && envoiRDV("Remise d'aplomb", "Recharge de la batterie")}>{languesDispo[choixLangue][29].text}</p>
-                            <p onClick={() => ((trioActif === 2) && !empecherClicTrio) && envoiRDV("Remise d'aplomb", "Remise de produit a essuie-glace")}>{languesDispo[choixLangue][30].text}</p>
-                            <p onClick={() => ((trioActif === 2) && !empecherClicTrio) && envoiRDV("Remise d'aplomb", "Remise de produit liquide de frein")}>{languesDispo[choixLangue][31].text}</p>
-                            <p onClick={() => ((trioActif === 2) && !empecherClicTrio) && envoiRDV("Remise d'aplomb", "Remise d'aplomb totale")}>{languesDispo[choixLangue][32].text}</p>
+                            <p onClick={() => ((trioActif === 3) && !empecherClicTrio) && envoiRDV("Remise d'aplomb", "Remise d'huile")}>{languesDispo[choixLangue][28].text}</p>
+                            <p onClick={() => ((trioActif === 3) && !empecherClicTrio) && envoiRDV("Remise d'aplomb", "Recharge de la batterie")}>{languesDispo[choixLangue][29].text}</p>
+                            <p onClick={() => ((trioActif === 3) && !empecherClicTrio) && envoiRDV("Remise d'aplomb", "Remise de produit a essuie-glace")}>{languesDispo[choixLangue][30].text}</p>
+                            <p onClick={() => ((trioActif === 3) && !empecherClicTrio) && envoiRDV("Remise d'aplomb", "Remise de produit liquide de frein")}>{languesDispo[choixLangue][31].text}</p>
+                            <p onClick={() => ((trioActif === 3) && !empecherClicTrio) && envoiRDV("Remise d'aplomb", "Remise d'aplomb totale")}>{languesDispo[choixLangue][32].text}</p>
                           </div>
                           <div className="psRep">
                               <p>{languesDispo[choixLangue][33].text}</p>

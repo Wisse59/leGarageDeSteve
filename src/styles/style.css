@@ -1601,23 +1601,23 @@ button[type=submit]:hover {
   height: 230px;
 }
 .postFacebook:nth-of-type(2) {
-  height: 607px;
+  height: 494px;
 }
 .postFacebook:nth-of-type(3) {
-  height: 552px;
+  height: 443px;
 }
 @media (max-width: 530px) {
   .postFacebook {
     width: 400px;
   }
   .postFacebook:first-of-type {
-    height: 270px;
+    height: 271px;
   }
   .postFacebook:nth-of-type(2) {
-    height: 570px;
+    height: 532px;
   }
   .postFacebook:nth-of-type(3) {
-    height: 536px;
+    height: 501px;
   }
 }
 @media (max-width: 414px) {
@@ -1625,13 +1625,13 @@ button[type=submit]:hover {
     width: 300px;
   }
   .postFacebook:first-of-type {
-    height: 289px;
+    height: 290px;
   }
   .postFacebook:nth-of-type(2) {
-    height: 548px;
+    height: 550px;
   }
   .postFacebook:nth-of-type(3) {
-    height: 500px;
+    height: 501.5px;
   }
 }
 @media (max-width: 310px) {
@@ -1639,12 +1639,12 @@ button[type=submit]:hover {
     width: 250px;
   }
   .postFacebook:first-of-type {
-    height: 344px;
+    height: 345px;
   }
   .postFacebook:nth-of-type(2) {
-    height: 583px;
+    height: 584.5px;
   }
   .postFacebook:nth-of-type(3) {
-    height: 517px;
+    height: 519px;
   }
 }/*# sourceMappingURL=style.css.map */

@@ -30,45 +30,45 @@
         height: 230px;
     }
     &:nth-of-type(2) {
-        height: 607px;
+        height: 494px;
     }
     &:nth-of-type(3) {
-        height: 552px;
+        height: 443px;
     }
     @media (max-width: 530px) {
         width: 400px;
         &:first-of-type {
-            height: 270px;
+            height: 271px;
         }
         &:nth-of-type(2) {
-            height: 570px;
+            height: 532px;
         }
         &:nth-of-type(3) {
-            height: 536px;
+            height: 501px;
         }
     }
     @media (max-width: 414px) {
         width: 300px;
         &:first-of-type {
-            height: 289px;
+            height: 290px;
         }
         &:nth-of-type(2) {
-            height: 548px;
+            height: 550px;
         }
         &:nth-of-type(3) {
-            height: 500px;
+            height: 501.5px;
         }
     }
     @media (max-width: 310px) {
         width: 250px;
         &:first-of-type {
-            height: 344px;
+            height: 345px;
         }
         &:nth-of-type(2) {
-            height: 583px;
+            height: 584.5px;
         }
         &:nth-of-type(3) {
-            height: 517px;
+            height: 519px;
         }
     }
 }
