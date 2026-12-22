@@ -4,7 +4,7 @@ const Footer = ({ choixLangue, languesDispo }) => {
     return (
       <footer>
           <div id="footerHautResponsive">
-              <h5>{languesDispo[choixLangue][3].text}</h5>
+              <h5>{languesDispo[choixLangue][2].text}</h5>
               <p id="descFooter"><span>“</span> {languesDispo[choixLangue][172].text} <span>”</span></p>
               <p id="adresseFooter"><i className="fa-solid fa-location-dot"></i>{languesDispo[choixLangue][173].text}</p>
           </div>

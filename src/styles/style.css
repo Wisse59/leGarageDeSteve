@@ -430,12 +430,9 @@ h6 {
   margin: 1rem 0;
 }
 
-#reparation {
-  padding: 1rem;
-}
-
 #repContainer {
   background: rgb(22, 22, 24);
+  padding: 0 1rem 1rem 1rem;
   color: white;
 }
 
@@ -1568,14 +1565,13 @@ button[type=submit]:hover {
           align-items: center;
   padding: 2rem 0;
   gap: 1rem;
-  min-height: calc(100vh - 16.33rem);
+  min-height: calc(100vh - 10rem);
   text-align: center;
 }
 #postsFacebook p {
   color: whitesmoke;
   font-size: 1.8rem;
   font-family: Caveat, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  margin: 0 0 1.5rem 0;
 }
 @media (max-width: 329px) {
   #postsFacebook p {
@@ -1595,56 +1591,7 @@ button[type=submit]:hover {
 
 .postFacebook {
   background-color: aliceblue;
-  width: 500px;
-}
-.postFacebook:first-of-type {
-  height: 230px;
-}
-.postFacebook:nth-of-type(2) {
-  height: 494px;
-}
-.postFacebook:nth-of-type(3) {
-  height: 443px;
-}
-@media (max-width: 530px) {
-  .postFacebook {
-    width: 400px;
-  }
-  .postFacebook:first-of-type {
-    height: 271px;
-  }
-  .postFacebook:nth-of-type(2) {
-    height: 532px;
-  }
-  .postFacebook:nth-of-type(3) {
-    height: 501px;
-  }
-}
-@media (max-width: 414px) {
-  .postFacebook {
-    width: 300px;
-  }
-  .postFacebook:first-of-type {
-    height: 290px;
-  }
-  .postFacebook:nth-of-type(2) {
-    height: 550px;
-  }
-  .postFacebook:nth-of-type(3) {
-    height: 501.5px;
-  }
-}
-@media (max-width: 310px) {
-  .postFacebook {
-    width: 250px;
-  }
-  .postFacebook:first-of-type {
-    height: 345px;
-  }
-  .postFacebook:nth-of-type(2) {
-    height: 584.5px;
-  }
-  .postFacebook:nth-of-type(3) {
-    height: 519px;
-  }
+  width: 82.4%;
+  max-width: 500px;
+  height: 100%;
 }/*# sourceMappingURL=style.css.map */

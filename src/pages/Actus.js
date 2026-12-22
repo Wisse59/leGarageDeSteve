@@ -8,7 +8,7 @@ function Actus({ choixLangue, setChoixLangue, languesDispo }) {
 
   useEffect(() => {
     axios //recuperation de mon API Meta Graph de Facebook dans une fonction dataActus
-      .get(`https://graph.facebook.com/v21.0/1358813243985908/posts?fields=permalink_url&limit=3&access_token=EAAQrFhv7OioBS5xvIXOfggU7JPq9EJn2M7RfZBk3KRiVzSZA9kXZAuXRWqcSMZAY4g0nKFKczSEUyycUyZCnwTu0h1xc3tokBD3dl9tdmuABPtAYpwXgxImOcxpMNVcyAVMkRJXJZBzQLI1ZBPgqcAYHqLPvUfGQaJNlbC3yzAoN7jpZCfZCeujcbyUyzm3TvCtmHdPsDC3VQ`)
+      .get(``) //ma cle n'est pas dispo sur github par soucis de securite !
       .then((res) => {
         setDataActus(res.data.data);
       })

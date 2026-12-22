@@ -1,17 +1,19 @@
+.pageActus {
+    background: url("../assets/img/fondActus.jpg") center/cover;
+}
 #postsFacebook {
     display: flex;
     flex-direction: column;
     align-items: center;
     padding: 2rem 0;
     gap: 1rem;
-    min-height: calc(100vh - 16.33rem);
+    min-height: calc(100vh - 10rem);
     text-align: center;
     //l'ecran moins le footer
     p {
         color: whitesmoke;
         font-size: 1.8rem;
         font-family: Caveat, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        margin: 0 0 1.5rem 0;
         @media (max-width: 329px) {
             font-size: 1.7rem;
         }
@@ -25,50 +27,7 @@
 }
 .postFacebook {
     background-color: aliceblue;
-    width: 500px;
-    &:first-of-type {
-        height: 230px;
-    }
-    &:nth-of-type(2) {
-        height: 494px;
-    }
-    &:nth-of-type(3) {
-        height: 443px;
-    }
-    @media (max-width: 530px) {
-        width: 400px;
-        &:first-of-type {
-            height: 271px;
-        }
-        &:nth-of-type(2) {
-            height: 532px;
-        }
-        &:nth-of-type(3) {
-            height: 501px;
-        }
-    }
-    @media (max-width: 414px) {
-        width: 300px;
-        &:first-of-type {
-            height: 290px;
-        }
-        &:nth-of-type(2) {
-            height: 550px;
-        }
-        &:nth-of-type(3) {
-            height: 501.5px;
-        }
-    }
-    @media (max-width: 310px) {
-        width: 250px;
-        &:first-of-type {
-            height: 345px;
-        }
-        &:nth-of-type(2) {
-            height: 584.5px;
-        }
-        &:nth-of-type(3) {
-            height: 519px;
-        }
-    }
+    width: 82.4%;
+    max-width: 500px;
+    height: 100%;
 }
